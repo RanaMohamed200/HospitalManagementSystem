@@ -45,9 +45,9 @@
             btnDelete = new Button();
             btnUpdate = new Button();
             btnAdd = new Button();
-            dataGridView1 = new DataGridView();
+            dgvPatients = new DataGridView();
             label1 = new Label();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dgvPatients).BeginInit();
             SuspendLayout();
             // 
             // lblGender
@@ -192,19 +192,19 @@
             btnAdd.Text = "Add";
             btnAdd.UseVisualStyleBackColor = true;
             // 
-            // dataGridView1
+            // dgvPatients
             // 
-            dataGridView1.AllowUserToAddRows = false;
-            dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
-            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Location = new Point(641, 88);
-            dataGridView1.MultiSelect = false;
-            dataGridView1.Name = "dataGridView1";
-            dataGridView1.ReadOnly = true;
-            dataGridView1.RowHeadersWidth = 62;
-            dataGridView1.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dataGridView1.Size = new Size(312, 401);
-            dataGridView1.TabIndex = 18;
+            dgvPatients.AllowUserToAddRows = false;
+            dgvPatients.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvPatients.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvPatients.Location = new Point(641, 88);
+            dgvPatients.MultiSelect = false;
+            dgvPatients.Name = "dgvPatients";
+            dgvPatients.ReadOnly = true;
+            dgvPatients.RowHeadersWidth = 62;
+            dgvPatients.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvPatients.Size = new Size(312, 401);
+            dgvPatients.TabIndex = 18;
             // 
             // label1
             // 
@@ -222,7 +222,7 @@
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(978, 594);
             Controls.Add(label1);
-            Controls.Add(dataGridView1);
+            Controls.Add(dgvPatients);
             Controls.Add(btnAdd);
             Controls.Add(btnUpdate);
             Controls.Add(btnDelete);
@@ -243,7 +243,7 @@
             Name = "PatientsForm";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "PatientsForm";
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dgvPatients).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -266,7 +266,7 @@
         private Button btnDelete;
         private Button btnUpdate;
         private Button btnAdd;
-        private DataGridView dataGridView1;
+        private DataGridView dgvPatients;
         private Label label1;
     }
 }

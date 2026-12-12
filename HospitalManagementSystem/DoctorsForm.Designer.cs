@@ -33,7 +33,7 @@
             btnDelete = new Button();
             btnSearch = new Button();
             btnClear = new Button();
-            dataGridView1 = new DataGridView();
+            dgvDoctors = new DataGridView();
             txtFirstName = new TextBox();
             textBox1 = new TextBox();
             lblFirstName = new Label();
@@ -47,7 +47,7 @@
             txtPhone = new TextBox();
             Patient_Phone = new Label();
             label1 = new Label();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dgvDoctors).BeginInit();
             SuspendLayout();
             // 
             // btnAdd
@@ -95,19 +95,19 @@
             btnClear.Text = "Clear";
             btnClear.UseVisualStyleBackColor = true;
             // 
-            // dataGridView1
+            // dgvDoctors
             // 
-            dataGridView1.AllowUserToAddRows = false;
-            dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
-            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Location = new Point(715, 69);
-            dataGridView1.MultiSelect = false;
-            dataGridView1.Name = "dataGridView1";
-            dataGridView1.ReadOnly = true;
-            dataGridView1.RowHeadersWidth = 62;
-            dataGridView1.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dataGridView1.Size = new Size(312, 401);
-            dataGridView1.TabIndex = 23;
+            dgvDoctors.AllowUserToAddRows = false;
+            dgvDoctors.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvDoctors.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvDoctors.Location = new Point(715, 69);
+            dgvDoctors.MultiSelect = false;
+            dgvDoctors.Name = "dgvDoctors";
+            dgvDoctors.ReadOnly = true;
+            dgvDoctors.RowHeadersWidth = 62;
+            dgvDoctors.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvDoctors.Size = new Size(312, 401);
+            dgvDoctors.TabIndex = 23;
             // 
             // txtFirstName
             // 
@@ -233,7 +233,7 @@
             Controls.Add(textBox1);
             Controls.Add(lblFirstName);
             Controls.Add(lblLastName);
-            Controls.Add(dataGridView1);
+            Controls.Add(dgvDoctors);
             Controls.Add(btnAdd);
             Controls.Add(btnUpdate);
             Controls.Add(btnDelete);
@@ -241,7 +241,7 @@
             Controls.Add(btnClear);
             Name = "DoctorsForm";
             Text = "DoctorsForm";
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dgvDoctors).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -253,7 +253,7 @@
         private Button btnDelete;
         private Button btnSearch;
         private Button btnClear;
-        private DataGridView dataGridView1;
+        private DataGridView dgvDoctors;
         private TextBox txtFirstName;
         private TextBox textBox1;
         private Label lblFirstName;

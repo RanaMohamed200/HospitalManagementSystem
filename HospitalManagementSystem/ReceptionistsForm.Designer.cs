@@ -43,9 +43,9 @@
             btnDelete = new Button();
             btnSearch = new Button();
             btnClear = new Button();
-            dataGridView1 = new DataGridView();
+            dgvReceptionists = new DataGridView();
             label1 = new Label();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dgvReceptionists).BeginInit();
             SuspendLayout();
             // 
             // txtFirstName
@@ -173,19 +173,19 @@
             btnClear.Text = "Clear";
             btnClear.UseVisualStyleBackColor = true;
             // 
-            // dataGridView1
+            // dgvReceptionists
             // 
-            dataGridView1.AllowUserToAddRows = false;
-            dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
-            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Location = new Point(671, 85);
-            dataGridView1.MultiSelect = false;
-            dataGridView1.Name = "dataGridView1";
-            dataGridView1.ReadOnly = true;
-            dataGridView1.RowHeadersWidth = 62;
-            dataGridView1.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dataGridView1.Size = new Size(312, 401);
-            dataGridView1.TabIndex = 49;
+            dgvReceptionists.AllowUserToAddRows = false;
+            dgvReceptionists.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvReceptionists.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvReceptionists.Location = new Point(671, 85);
+            dgvReceptionists.MultiSelect = false;
+            dgvReceptionists.Name = "dgvReceptionists";
+            dgvReceptionists.ReadOnly = true;
+            dgvReceptionists.RowHeadersWidth = 62;
+            dgvReceptionists.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvReceptionists.Size = new Size(312, 401);
+            dgvReceptionists.TabIndex = 49;
             // 
             // label1
             // 
@@ -203,7 +203,7 @@
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1017, 603);
             Controls.Add(label1);
-            Controls.Add(dataGridView1);
+            Controls.Add(dgvReceptionists);
             Controls.Add(btnAdd);
             Controls.Add(btnUpdate);
             Controls.Add(btnDelete);
@@ -221,7 +221,7 @@
             Controls.Add(lblLastName);
             Name = "ReceptionistsForm";
             Text = "Receptionists Management";
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dgvReceptionists).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -243,7 +243,7 @@
         private Button btnDelete;
         private Button btnSearch;
         private Button btnClear;
-        private DataGridView dataGridView1;
+        private DataGridView dgvReceptionists;
         private Label label1;
     }
 }

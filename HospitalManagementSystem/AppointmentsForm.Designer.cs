@@ -33,7 +33,7 @@
             btnDelete = new Button();
             btnSearch = new Button();
             btnClear = new Button();
-            dataGridView1 = new DataGridView();
+            dgvAppointments = new DataGridView();
             btnCheck = new Button();
             dtpDate = new DateTimePicker();
             txtReason = new TextBox();
@@ -49,7 +49,7 @@
             dtpTime = new DateTimePicker();
             cmbStatus = new ComboBox();
             lblStatus = new Label();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dgvAppointments).BeginInit();
             SuspendLayout();
             // 
             // btnAdd
@@ -97,19 +97,19 @@
             btnClear.Text = "Clear";
             btnClear.UseVisualStyleBackColor = true;
             // 
-            // dataGridView1
+            // dgvAppointments
             // 
-            dataGridView1.AllowUserToAddRows = false;
-            dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
-            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Location = new Point(568, 28);
-            dataGridView1.MultiSelect = false;
-            dataGridView1.Name = "dataGridView1";
-            dataGridView1.ReadOnly = true;
-            dataGridView1.RowHeadersWidth = 62;
-            dataGridView1.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dataGridView1.Size = new Size(312, 401);
-            dataGridView1.TabIndex = 71;
+            dgvAppointments.AllowUserToAddRows = false;
+            dgvAppointments.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvAppointments.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvAppointments.Location = new Point(568, 28);
+            dgvAppointments.MultiSelect = false;
+            dgvAppointments.Name = "dgvAppointments";
+            dgvAppointments.ReadOnly = true;
+            dgvAppointments.RowHeadersWidth = 62;
+            dgvAppointments.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvAppointments.Size = new Size(312, 401);
+            dgvAppointments.TabIndex = 71;
             // 
             // btnCheck
             // 
@@ -261,10 +261,10 @@
             Controls.Add(btnDelete);
             Controls.Add(btnSearch);
             Controls.Add(btnClear);
-            Controls.Add(dataGridView1);
+            Controls.Add(dgvAppointments);
             Name = "AppointmentsForm";
             Text = "Appointments Management";
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dgvAppointments).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -276,7 +276,7 @@
         private Button btnDelete;
         private Button btnSearch;
         private Button btnClear;
-        private DataGridView dataGridView1;
+        private DataGridView dgvAppointments;
         private Button btnCheck;
         private DateTimePicker dtpDate;
         private TextBox txtReason;

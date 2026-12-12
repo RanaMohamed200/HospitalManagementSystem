@@ -40,8 +40,8 @@
             btnDelete = new Button();
             btnSearch = new Button();
             btnClear = new Button();
-            dataGridView1 = new DataGridView();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
+            dgvMedicines = new DataGridView();
+            ((System.ComponentModel.ISupportInitialize)dgvMedicines).BeginInit();
             SuspendLayout();
             // 
             // label1
@@ -148,26 +148,26 @@
             btnClear.Text = "Clear";
             btnClear.UseVisualStyleBackColor = true;
             // 
-            // dataGridView1
+            // dgvMedicines
             // 
-            dataGridView1.AllowUserToAddRows = false;
-            dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
-            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Location = new Point(630, 50);
-            dataGridView1.MultiSelect = false;
-            dataGridView1.Name = "dataGridView1";
-            dataGridView1.ReadOnly = true;
-            dataGridView1.RowHeadersWidth = 62;
-            dataGridView1.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dataGridView1.Size = new Size(312, 401);
-            dataGridView1.TabIndex = 54;
+            dgvMedicines.AllowUserToAddRows = false;
+            dgvMedicines.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvMedicines.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvMedicines.Location = new Point(630, 50);
+            dgvMedicines.MultiSelect = false;
+            dgvMedicines.Name = "dgvMedicines";
+            dgvMedicines.ReadOnly = true;
+            dgvMedicines.RowHeadersWidth = 62;
+            dgvMedicines.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvMedicines.Size = new Size(312, 401);
+            dgvMedicines.TabIndex = 54;
             // 
             // MedicinesForm
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(967, 577);
-            Controls.Add(dataGridView1);
+            Controls.Add(dgvMedicines);
             Controls.Add(btnAdd);
             Controls.Add(btnUpdate);
             Controls.Add(btnDelete);
@@ -182,7 +182,7 @@
             Controls.Add(label1);
             Name = "MedicinesForm";
             Text = "Medicines Management";
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dgvMedicines).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -201,6 +201,6 @@
         private Button btnDelete;
         private Button btnSearch;
         private Button btnClear;
-        private DataGridView dataGridView1;
+        private DataGridView dgvMedicines;
     }
 }

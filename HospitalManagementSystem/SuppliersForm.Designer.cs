@@ -38,8 +38,8 @@
             btnDelete = new Button();
             btnSearch = new Button();
             btnClear = new Button();
-            dataGridView1 = new DataGridView();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
+            dgvSuppliers = new DataGridView();
+            ((System.ComponentModel.ISupportInitialize)dgvSuppliers).BeginInit();
             SuspendLayout();
             // 
             // label1
@@ -129,19 +129,19 @@
             btnClear.Text = "Clear";
             btnClear.UseVisualStyleBackColor = true;
             // 
-            // dataGridView1
+            // dgvSuppliers
             // 
-            dataGridView1.AllowUserToAddRows = false;
-            dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
-            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Location = new Point(606, 45);
-            dataGridView1.MultiSelect = false;
-            dataGridView1.Name = "dataGridView1";
-            dataGridView1.ReadOnly = true;
-            dataGridView1.RowHeadersWidth = 62;
-            dataGridView1.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dataGridView1.Size = new Size(312, 401);
-            dataGridView1.TabIndex = 65;
+            dgvSuppliers.AllowUserToAddRows = false;
+            dgvSuppliers.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvSuppliers.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvSuppliers.Location = new Point(606, 45);
+            dgvSuppliers.MultiSelect = false;
+            dgvSuppliers.Name = "dgvSuppliers";
+            dgvSuppliers.ReadOnly = true;
+            dgvSuppliers.RowHeadersWidth = 62;
+            dgvSuppliers.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvSuppliers.Size = new Size(312, 401);
+            dgvSuppliers.TabIndex = 65;
             // 
             // SuppliersForm
             // 
@@ -153,7 +153,7 @@
             Controls.Add(btnDelete);
             Controls.Add(btnSearch);
             Controls.Add(btnClear);
-            Controls.Add(dataGridView1);
+            Controls.Add(dgvSuppliers);
             Controls.Add(txtPhone);
             Controls.Add(Patient_Phone);
             Controls.Add(lblSupplierNam);
@@ -161,7 +161,7 @@
             Controls.Add(label1);
             Name = "SuppliersForm";
             Text = "Suppliers Management";
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dgvSuppliers).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -178,6 +178,6 @@
         private Button btnDelete;
         private Button btnSearch;
         private Button btnClear;
-        private DataGridView dataGridView1;
+        private DataGridView dgvSuppliers;
     }
 }

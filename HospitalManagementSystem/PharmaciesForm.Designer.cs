@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            dataGridView1 = new DataGridView();
+            dgvPharmacies = new DataGridView();
             btnAdd = new Button();
             btnUpdate = new Button();
             btnDelete = new Button();
@@ -41,22 +41,22 @@
             txtMedStatus = new TextBox();
             txtPharmName = new TextBox();
             label3 = new Label();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dgvPharmacies).BeginInit();
             SuspendLayout();
             // 
-            // dataGridView1
+            // dgvPharmacies
             // 
-            dataGridView1.AllowUserToAddRows = false;
-            dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
-            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Location = new Point(597, 81);
-            dataGridView1.MultiSelect = false;
-            dataGridView1.Name = "dataGridView1";
-            dataGridView1.ReadOnly = true;
-            dataGridView1.RowHeadersWidth = 62;
-            dataGridView1.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dataGridView1.Size = new Size(312, 401);
-            dataGridView1.TabIndex = 55;
+            dgvPharmacies.AllowUserToAddRows = false;
+            dgvPharmacies.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvPharmacies.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvPharmacies.Location = new Point(597, 81);
+            dgvPharmacies.MultiSelect = false;
+            dgvPharmacies.Name = "dgvPharmacies";
+            dgvPharmacies.ReadOnly = true;
+            dgvPharmacies.RowHeadersWidth = 62;
+            dgvPharmacies.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvPharmacies.Size = new Size(312, 401);
+            dgvPharmacies.TabIndex = 55;
             // 
             // btnAdd
             // 
@@ -178,17 +178,17 @@
             Controls.Add(btnDelete);
             Controls.Add(btnSearch);
             Controls.Add(btnClear);
-            Controls.Add(dataGridView1);
+            Controls.Add(dgvPharmacies);
             Name = "PharmaciesForm";
             Text = "Pharmacies Management";
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dgvPharmacies).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
 
         #endregion
 
-        private DataGridView dataGridView1;
+        private DataGridView dgvPharmacies;
         private Button btnAdd;
         private Button btnUpdate;
         private Button btnDelete;
