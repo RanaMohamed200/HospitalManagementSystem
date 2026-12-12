@@ -30,7 +30,7 @@
         {
             label1 = new Label();
             lblSupplierName = new Label();
-            lblSupplierNam = new TextBox();
+            txtSupplierName = new TextBox();
             txtPhone = new TextBox();
             Patient_Phone = new Label();
             btnAdd = new Button();
@@ -61,12 +61,12 @@
             lblSupplierName.TabIndex = 1;
             lblSupplierName.Text = "Supplier Name";
             // 
-            // lblSupplierNam
+            // txtSupplierName
             // 
-            lblSupplierNam.Location = new Point(193, 155);
-            lblSupplierNam.Name = "lblSupplierNam";
-            lblSupplierNam.Size = new Size(294, 31);
-            lblSupplierNam.TabIndex = 2;
+            txtSupplierName.Location = new Point(193, 155);
+            txtSupplierName.Name = "txtSupplierName";
+            txtSupplierName.Size = new Size(294, 31);
+            txtSupplierName.TabIndex = 2;
             // 
             // txtPhone
             // 
@@ -156,7 +156,7 @@
             Controls.Add(dgvSuppliers);
             Controls.Add(txtPhone);
             Controls.Add(Patient_Phone);
-            Controls.Add(lblSupplierNam);
+            Controls.Add(txtSupplierName);
             Controls.Add(lblSupplierName);
             Controls.Add(label1);
             Name = "SuppliersForm";
@@ -170,7 +170,7 @@
 
         private Label label1;
         private Label lblSupplierName;
-        private TextBox lblSupplierNam;
+        private TextBox txtSupplierName;
         private TextBox txtPhone;
         private Label Patient_Phone;
         private Button btnAdd;

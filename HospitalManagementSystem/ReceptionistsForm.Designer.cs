@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             txtFirstName = new TextBox();
-            textBox1 = new TextBox();
+            txtLastName = new TextBox();
             lblFirstName = new Label();
             lblLastName = new Label();
             txtPhone = new TextBox();
@@ -55,12 +55,12 @@
             txtFirstName.Size = new Size(294, 31);
             txtFirstName.TabIndex = 31;
             // 
-            // textBox1
+            // txtLastName
             // 
-            textBox1.Location = new Point(208, 184);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(294, 31);
-            textBox1.TabIndex = 30;
+            txtLastName.Location = new Point(208, 184);
+            txtLastName.Name = "txtLastName";
+            txtLastName.Size = new Size(294, 31);
+            txtLastName.TabIndex = 30;
             // 
             // lblFirstName
             // 
@@ -216,7 +216,7 @@
             Controls.Add(txtEmail);
             Controls.Add(lblEmail);
             Controls.Add(txtFirstName);
-            Controls.Add(textBox1);
+            Controls.Add(txtLastName);
             Controls.Add(lblFirstName);
             Controls.Add(lblLastName);
             Name = "ReceptionistsForm";
@@ -229,7 +229,7 @@
         #endregion
 
         private TextBox txtFirstName;
-        private TextBox textBox1;
+        private TextBox txtLastName;
         private Label lblFirstName;
         private Label lblLastName;
         private TextBox txtPhone;

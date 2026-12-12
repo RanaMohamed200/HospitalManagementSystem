@@ -31,7 +31,7 @@
             lblGender = new Label();
             lblLastName = new Label();
             lblFirstName = new Label();
-            textBox1 = new TextBox();
+            txtLastName = new TextBox();
             txtFirstName = new TextBox();
             cmbGender = new ComboBox();
             Patient_Phone = new Label();
@@ -77,12 +77,12 @@
             lblFirstName.TabIndex = 3;
             lblFirstName.Text = "First Name";
             // 
-            // textBox1
+            // txtLastName
             // 
-            textBox1.Location = new Point(200, 160);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(294, 31);
-            textBox1.TabIndex = 4;
+            txtLastName.Location = new Point(200, 160);
+            txtLastName.Name = "txtLastName";
+            txtLastName.Size = new Size(294, 31);
+            txtLastName.TabIndex = 4;
             // 
             // txtFirstName
             // 
@@ -236,7 +236,7 @@
             Controls.Add(Patient_Phone);
             Controls.Add(cmbGender);
             Controls.Add(txtFirstName);
-            Controls.Add(textBox1);
+            Controls.Add(txtLastName);
             Controls.Add(lblFirstName);
             Controls.Add(lblLastName);
             Controls.Add(lblGender);
@@ -252,7 +252,7 @@
         private Label lblGender;
         private Label lblLastName;
         private Label lblFirstName;
-        private TextBox textBox1;
+        private TextBox txtLastName;
         private TextBox txtFirstName;
         private ComboBox cmbGender;
         private Label Patient_Phone;

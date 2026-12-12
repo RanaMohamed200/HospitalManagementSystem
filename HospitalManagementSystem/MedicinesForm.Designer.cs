@@ -34,7 +34,7 @@
             lblMedName = new Label();
             txtDescription = new TextBox();
             txtForm = new TextBox();
-            textBox3 = new TextBox();
+            txtMedName = new TextBox();
             btnAdd = new Button();
             btnUpdate = new Button();
             btnDelete = new Button();
@@ -96,12 +96,12 @@
             txtForm.Size = new Size(218, 31);
             txtForm.TabIndex = 5;
             // 
-            // textBox3
+            // txtMedName
             // 
-            textBox3.Location = new Point(189, 117);
-            textBox3.Name = "textBox3";
-            textBox3.Size = new Size(218, 31);
-            textBox3.TabIndex = 6;
+            txtMedName.Location = new Point(189, 117);
+            txtMedName.Name = "txtMedName";
+            txtMedName.Size = new Size(218, 31);
+            txtMedName.TabIndex = 6;
             // 
             // btnAdd
             // 
@@ -173,7 +173,7 @@
             Controls.Add(btnDelete);
             Controls.Add(btnSearch);
             Controls.Add(btnClear);
-            Controls.Add(textBox3);
+            Controls.Add(txtMedName);
             Controls.Add(txtForm);
             Controls.Add(txtDescription);
             Controls.Add(lblMedName);
@@ -195,7 +195,7 @@
         private Label lblMedName;
         private TextBox txtDescription;
         private TextBox txtForm;
-        private TextBox textBox3;
+        private TextBox txtMedName;
         private Button btnAdd;
         private Button btnUpdate;
         private Button btnDelete;

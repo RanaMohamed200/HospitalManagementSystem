@@ -35,7 +35,7 @@
             btnClear = new Button();
             dgvDoctors = new DataGridView();
             txtFirstName = new TextBox();
-            textBox1 = new TextBox();
+            txtLastName = new TextBox();
             lblFirstName = new Label();
             lblLastName = new Label();
             lblEmail = new Label();
@@ -116,12 +116,12 @@
             txtFirstName.Size = new Size(294, 31);
             txtFirstName.TabIndex = 27;
             // 
-            // textBox1
+            // txtLastName
             // 
-            textBox1.Location = new Point(192, 144);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(294, 31);
-            textBox1.TabIndex = 26;
+            txtLastName.Location = new Point(192, 144);
+            txtLastName.Name = "txtLastName";
+            txtLastName.Size = new Size(294, 31);
+            txtLastName.TabIndex = 26;
             // 
             // lblFirstName
             // 
@@ -230,7 +230,7 @@
             Controls.Add(lblSpecialization);
             Controls.Add(lblEmail);
             Controls.Add(txtFirstName);
-            Controls.Add(textBox1);
+            Controls.Add(txtLastName);
             Controls.Add(lblFirstName);
             Controls.Add(lblLastName);
             Controls.Add(dgvDoctors);
@@ -255,7 +255,7 @@
         private Button btnClear;
         private DataGridView dgvDoctors;
         private TextBox txtFirstName;
-        private TextBox textBox1;
+        private TextBox txtLastName;
         private Label lblFirstName;
         private Label lblLastName;
         private Label lblEmail;

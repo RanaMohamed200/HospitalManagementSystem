@@ -50,7 +50,7 @@
             dgvOrders.ReadOnly = true;
             dgvOrders.RowHeadersWidth = 62;
             dgvOrders.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvOrders.Size = new Size(312, 401);
+            dgvOrders.Size = new Size(295, 401);
             dgvOrders.TabIndex = 103;
             // 
             // btnAdd
